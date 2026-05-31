@@ -41,7 +41,7 @@ fun CovidScreen() {
     ) {
 
         Image(
-            painter = painterResource(id = R.drawable.image13), // твоя картинка
+            painter = painterResource(id = R.drawable.image13),
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize()
